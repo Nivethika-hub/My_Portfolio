@@ -1,15 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Nivethika M | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>My Portfolio</h1>
+    <div class="bg-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Nivethika.</a>
+            <ul class="nav-links">
+                <li><a href="#about">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+            </ul>
+        </div>
+    </nav>
 
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content fade-in">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="gradient-text">Nivethika M</h1>
+                <h2 class="role">AI/ML Developer & Web Enthusiast</h2>
+                <div class="contact-info">
+                    <a href="mailto:nivethika.m2024aiml@sece.ac.in"><i class="fas fa-envelope"></i> nivethika.m2024aiml@sece.ac.in</a>
+                    <a href="tel:7339289298"><i class="fas fa-phone"></i> +91 7339289298</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" title="LeetCode"><i class="fas fa-code"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="about" class="section fade-in">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>B.E in AI and ML</h3>
+                        <h4>Sri Eshwar College of Engineering</h4>
+                        <p class="date">2024 - 2028</p>
+                        <p>CGPA: 8.6 (IVth-sem)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Higher Secondary (12th Grade)</h3>
+                        <h4>Velankanni Public School</h4>
+                        <p class="date">2022 - 2024</p>
+                        <p>Score: 92.4%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Secondary School (10th Grade)</h3>
+                        <h4>Velankanni Public School</h4>
+                        <p class="date">2021 - 2022</p>
+                        <p>Score: 91.7%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-laptop-code"></i> Languages</h3>
+                    <div class="tags">
+                        <span>C</span><span>C++</span><span>Python</span><span>Java</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-layer-group"></i> Frontend Frameworks</h3>
+                    <div class="tags">
+                        <span>ReactJS</span><span>React Native</span><span>TailwindCSS</span><span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="tags">
+                        <span>Node.js</span><span>Express.js</span><span>REST APIs</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-database"></i> Database</h3>
+                    <div class="tags">
+                        <span>MongoDB</span><span>MySQL</span><span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-tools"></i> Tools & Services</h3>
+                    <div class="tags">
+                        <span>Git</span><span>GitHub</span><span>Postman</span><span>Docker</span><span>AWS</span><span>BitBucket</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-brain"></i> Core Concepts</h3>
+                    <div class="tags">
+                        <span>Data Structures & Algorithms</span><span>OOPS</span><span>DBMS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section fade-in">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Traffic Congestion: AI Traffic Flow Optimizer</h3>
+                        <span class="project-date">2026 (Ongoing)</span>
+                    </div>
+                    <p>Dynamic AI Traffic Flow Optimizer & Emergency Grid: An intelligent traffic management system that uses real-time computer vision to dynamically adjust signal timings based on live traffic density. Enables an AI-powered green corridor to prioritize and clear routes for emergency vehicles.</p>
+                </div>
+                
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>MathGaze</h3>
+                        <span class="project-date">2026</span>
+                    </div>
+                    <p>Interactive web-based math learning platform for children. Built the frontend using React.js and implemented backend services with Supabase, integrating MongoDB for efficient data storage. Enabled secure user authentication, progress tracking, and interactive quizzes.</p>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>SkillSwap</h3>
+                        <span class="project-date">Feb 2025</span>
+                    </div>
+                    <p>A web platform where users can exchange skills instead of paying money. Features include user login and registration, skill matching, swap request handling, and a rating system to create a collaborative learning community.</p>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <h3>Mobile Companion System</h3>
+                        <span class="project-date">2025</span>
+                    </div>
+                    <p>Mobile companion application designed specifically for mine workers to enhance connectivity and safety monitoring.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section fade-in">
+            <h2 class="section-title">Experience & Internships</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Product Development Intern</h3>
+                        <h4>Synapslogic</h4>
+                        <p class="date">Feb 2026</p>
+                        <p>Building AI-powered chatbots focusing on natural language understanding, scalable deployment, and real-world product development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>MERN Stack Intern</h3>
+                        <h4>Better Tomorrow</h4>
+                        <p class="date">Continuous Learning</p>
+                        <p>Specialized training and practical application in MongoDB, Express, React, and Node.js.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profiles & Achievements Section -->
+        <section id="achievements" class="section fade-in">
+            <h2 class="section-title">Profiles & Achievements</h2>
+            <div class="two-col-grid">
+                <div class="profiles glass-card">
+                    <h3 class="subsection-title">Coding Profiles</h3>
+                    <ul class="profile-list">
+                        <li>
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <strong>LeetCode</strong>
+                                <p>Solved 100+ problems | Global Rank: 1,457,320</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-keyboard"></i>
+                            <div>
+                                <strong>Skillrack</strong>
+                                <p>Solved 926 Problems | Received 6+ certificates</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-utensils"></i>
+                            <div>
+                                <strong>CodeChef</strong>
+                                <p>Solved 120 Problems</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="achievements glass-card">
+                    <h3 class="subsection-title">Achievements & Certifications</h3>
+                    <ul class="achievement-list">
+                        <li><i class="fas fa-trophy"></i> First Place Presentation at DAKSHAA T25</li>
+                        <li><i class="fas fa-trophy"></i> Secured Second Place Presentation at ASTHRA</li>
+                        <li><i class="fas fa-certificate"></i> Shortlisted in Odoo Hackathon organized by Odoo Business Management</li>
+                        <li><i class="fas fa-certificate"></i> Certifications from Udemy & IIT BOMBAY</li>
+                        <li><i class="fas fa-stamp"></i> Completion of C & C++ Training</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Nivethika M. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach((element) => {
+            observer.observe(element);
+        });
+    </script>
 </body>
-
 </html>
